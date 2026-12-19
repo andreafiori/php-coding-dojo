@@ -70,7 +70,7 @@ class FrogRiverOne
      * Task score:  100%
      *
      * @param int $X Destionation position X
-     * @param array Non-empty zero-indexed array A
+     * @param array $A Non-empty zero-indexed array A
      *
      * @return int Earliest time when the frog can jump to the other side of the river
      */

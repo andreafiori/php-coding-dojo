@@ -49,7 +49,7 @@ class StoneWall
      * Performance: 100%
      * Task score:  100%
      *
-     * @param int[] Zero-indexed array H of N positive integers, specifying the height of the wall at some position
+     * @param int[] $H Zero-indexed array H of N positive integers, specifying the height of the wall at some position
      *
      * @return int The minimum number of stone blocks needed to build it
      */

@@ -109,7 +109,7 @@ class Ladder
      * @param int $MIN_P Minimum modulo P
      * @param int $MAX_P Maximum modulo P
      *
-     * @return $cache array[P][climb_combinations_for_number_of_rungs]
+     * @return array array[P][climb_combinations_for_number_of_rungs]
      */
     public function buildCache(int $MAX_RUNGS,int $MIN_P,int $MAX_P)
     {

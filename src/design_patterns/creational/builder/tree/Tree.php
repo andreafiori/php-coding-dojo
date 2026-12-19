@@ -13,7 +13,7 @@ class Tree
     private $_right;
 
     /**
-     * @param integer
+     * @param integer $value
      */
     public function __construct($value)
     {

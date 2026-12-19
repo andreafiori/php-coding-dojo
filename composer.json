@@ -31,7 +31,7 @@
     "scripts": {
         "test": "phpunit -c tests",
         "testdox": "phpunit -c tests --testdox",
-        "stan": "phpstan analyse",
+        "stan": "phpstan analyse --no-progress",
         "post-install-cmd": [
             "@composer dump-autoload"
         ],

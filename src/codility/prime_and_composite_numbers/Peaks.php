@@ -99,7 +99,7 @@ class Peaks
      * Performance: 100%
      * Task score:  100%
      *
-     * @param array Non-empty zero-indexed array A consisting of N integers
+     * @param array $A Non-empty zero-indexed array A consisting of N integers
      *
      * @return int The maximum number of blocks into which A can be divided
      */

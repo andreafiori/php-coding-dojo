@@ -55,7 +55,7 @@ class NumberOfDiscIntersections
      * Performance: 100%
      * Task score:  100%
      *
-     * @param int[] Zero-indexed array A of N non-negative integers, specifying the radiuses of the discs
+     * @param int[] $A Zero-indexed array A of N non-negative integers, specifying the radiuses of the discs
      *
      * @return int The number of (unordered) pairs of intersecting discs,
      * or −1 if the number of intersecting pairs exceeds 10,000,000

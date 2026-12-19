@@ -55,40 +55,10 @@ parameters:
 			path: src/algorithms/strings/StringCalculator.php
 
 		-
-			message: '#^PHPDoc tag @param has invalid value \(array Non\-empty zero\-indexed array A\)\: Unexpected token "Non\-empty", expected variable at offset 293 on line 11$#'
-			identifier: phpDoc.parseError
-			count: 1
-			path: src/codility/counting_elements/FrogRiverOne.php
-
-		-
-			message: '#^PHPDoc tag @return has invalid value \(\$cache array\[P\]\[climb_combinations_for_number_of_rungs\]\)\: Unexpected token "\$cache", expected type at offset 335 on line 9$#'
-			identifier: phpDoc.parseError
-			count: 1
-			path: src/codility/fibonacci_numbers/Ladder.php
-
-		-
-			message: '#^PHPDoc tag @param has invalid value \(int\[\] Non\-empty zero\-indexed array A consisting of N integers\)\: Unexpected token "Non\-empty", expected variable at offset 214 on line 8$#'
-			identifier: phpDoc.parseError
-			count: 1
-			path: src/codility/prefix_sums/MinAvgTwoSlice.php
-
-		-
 			message: '#^Method codility\\prime_and_composite_numbers\\Flags\:\:solution\(\) should return int but returns float\.$#'
 			identifier: return.type
 			count: 1
 			path: src/codility/prime_and_composite_numbers/Flags.php
-
-		-
-			message: '#^PHPDoc tag @param has invalid value \(array Non\-empty zero\-indexed array A consisting of N integers\)\: Unexpected token "Non\-empty", expected variable at offset 214 on line 8$#'
-			identifier: phpDoc.parseError
-			count: 1
-			path: src/codility/prime_and_composite_numbers/Peaks.php
-
-		-
-			message: '#^PHPDoc tag @param has invalid value \(int\[\] Zero\-indexed array A of N non\-negative integers, specifying the radiuses of the discs\)\: Unexpected token "Zero\-indexed", expected variable at offset 214 on line 8$#'
-			identifier: phpDoc.parseError
-			count: 1
-			path: src/codility/sorting/NumberOfDiscIntersections.php
 
 		-
 			message: '#^PHPDoc tag @param references unknown parameter\: \$A$#'
@@ -107,18 +77,6 @@ parameters:
 			identifier: parameter.notFound
 			count: 1
 			path: src/codility/sorting/Triangle.php
-
-		-
-			message: '#^PHPDoc tag @param has invalid value \(int\[\] Zero\-indexed array H of N positive integers, specifying the height of the wall at some position\)\: Unexpected token "Zero\-indexed", expected variable at offset 212 on line 8$#'
-			identifier: phpDoc.parseError
-			count: 1
-			path: src/codility/stacks_and_queues/StoneWall.php
-
-		-
-			message: '#^PHPDoc tag @param has invalid value \(int The minimal difference that can be achieved\)\: Unexpected token "The", expected variable at offset 311 on line 12$#'
-			identifier: phpDoc.parseError
-			count: 1
-			path: src/codility/time_complexity/TapeEquilibrium.php
 
 		-
 			message: '#^Undefined variable\: \$this$#'
@@ -277,60 +235,6 @@ parameters:
 			path: src/design_patterns/behavioral/observer/newspaper/testNewspaper.php
 
 		-
-			message: '#^Method design_patterns\\behavioral\\state\\book\\BookContext\:\:getBookTitleState\(\) should return string\|null but returns design_patterns\\behavioral\\state\\book\\BookTitleStateInterface\|null\.$#'
-			identifier: return.type
-			count: 1
-			path: src/design_patterns/behavioral/state/book/BookContext.php
-
-		-
-			message: '#^Parameter \#1 \$context of method design_patterns\\behavioral\\state\\book\\BookTitleStateInterface\:\:showTitle\(\) expects string, \$this\(design_patterns\\behavioral\\state\\book\\BookContext\) given\.$#'
-			identifier: argument.type
-			count: 1
-			path: src/design_patterns/behavioral/state/book/BookContext.php
-
-		-
-			message: '#^Parameter \#1 \$titleState_in of method design_patterns\\behavioral\\state\\book\\BookContext\:\:setTitleState\(\) expects string, design_patterns\\behavioral\\state\\book\\BookTitleStateStars given\.$#'
-			identifier: argument.type
-			count: 1
-			path: src/design_patterns/behavioral/state/book/BookContext.php
-
-		-
-			message: '#^Property design_patterns\\behavioral\\state\\book\\BookContext\:\:\$bookTitleState \(design_patterns\\behavioral\\state\\book\\BookTitleStateInterface\|null\) does not accept string\.$#'
-			identifier: assign.propertyType
-			count: 1
-			path: src/design_patterns/behavioral/state/book/BookContext.php
-
-		-
-			message: '#^Property design_patterns\\behavioral\\state\\book\\BookContext\:\:\$bookTitleState \(design_patterns\\behavioral\\state\\book\\BookTitleStateInterface\|null\) is never assigned design_patterns\\behavioral\\state\\book\\BookTitleStateInterface so it can be removed from the property type\.$#'
-			identifier: property.unusedType
-			count: 1
-			path: src/design_patterns/behavioral/state/book/BookContext.php
-
-		-
-			message: '#^Call to an undefined method design_patterns\\behavioral\\state\\book\\BookTitleStateInterface\:\:getBook\(\)\.$#'
-			identifier: method.notFound
-			count: 1
-			path: src/design_patterns/behavioral/state/book/BookTitleStateExclaim.php
-
-		-
-			message: '#^Call to an undefined method design_patterns\\behavioral\\state\\book\\BookTitleStateInterface\:\:setTitleState\(\)\.$#'
-			identifier: method.notFound
-			count: 1
-			path: src/design_patterns/behavioral/state/book/BookTitleStateExclaim.php
-
-		-
-			message: '#^Cannot call method getBook\(\) on string\.$#'
-			identifier: method.nonObject
-			count: 1
-			path: src/design_patterns/behavioral/state/book/BookTitleStateStars.php
-
-		-
-			message: '#^Cannot call method setTitleState\(\) on string\.$#'
-			identifier: method.nonObject
-			count: 1
-			path: src/design_patterns/behavioral/state/book/BookTitleStateStars.php
-
-		-
 			message: '#^Loose comparison using \=\= between null and null will always evaluate to true\.$#'
 			identifier: equal.alwaysTrue
 			count: 1
@@ -389,12 +293,6 @@ parameters:
 			identifier: class.notFound
 			count: 1
 			path: src/design_patterns/creational/builder/book/test.php
-
-		-
-			message: '#^PHPDoc tag @param has invalid value \(integer\)\: Unexpected token "\\r\\n     ", expected variable at offset 26 on line 2$#'
-			identifier: phpDoc.parseError
-			count: 1
-			path: src/design_patterns/creational/builder/tree/Tree.php
 
 		-
 			message: '#^Property OReillyFactoryMethod\:\:\$context is never read, only written\.$#'
@@ -631,18 +529,6 @@ parameters:
 			path: src/design_patterns/structural/composite/FileComponent.php
 
 		-
-			message: '#^Parameter \$file of method ComponentInterface\:\:addFile\(\) has invalid type HardDriveContent\.$#'
-			identifier: class.notFound
-			count: 1
-			path: src/design_patterns/structural/composite/FileComponent.php
-
-		-
-			message: '#^Parameter \$file of method ComponentInterface\:\:removeFile\(\) has invalid type HardDriveContent\.$#'
-			identifier: class.notFound
-			count: 1
-			path: src/design_patterns/structural/composite/FileComponent.php
-
-		-
 			message: '#^Property Team\:\:\$_name is never read, only written\.$#'
 			identifier: property.onlyWritten
 			count: 1
@@ -653,12 +539,6 @@ parameters:
 			identifier: variable.undefined
 			count: 1
 			path: src/design_patterns/structural/composite/composite-sample1.php
-
-		-
-			message: '#^Method P\:\:getName\(\) should return string but return statement is missing\.$#'
-			identifier: return.missing
-			count: 1
-			path: src/design_patterns/structural/composite/eye.php
 
 		-
 			message: '#^Return type \(\$this\(CompositeListItem\)\) of method CompositeListItem\:\:getComposite\(\) should be compatible with return type \(null\) of method ListItem\:\:getComposite\(\)$#'
@@ -893,12 +773,6 @@ parameters:
 			identifier: argument.type
 			count: 4
 			path: tests/design_patterns/behavioral/memento/MementoBookTest.php
-
-		-
-			message: '#^Parameter \#1 \$book of class design_patterns\\behavioral\\state\\book\\BookContext constructor expects string, design_patterns\\behavioral\\state\\book\\Book given\.$#'
-			identifier: argument.type
-			count: 1
-			path: tests/design_patterns/behavioral/state/BookStateTest.php
 
 		-
 			message: '#^Property design_patterns\\creational\\abstract_factory\\CarFactoryTest\:\:\$carFactory is never read, only written\.$#'

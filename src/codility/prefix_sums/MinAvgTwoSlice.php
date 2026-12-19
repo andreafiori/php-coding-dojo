@@ -68,7 +68,7 @@ class MinAvgTwoSlice
      * Performance: 100%
      * Task score:  100%
      *
-     * @param int[] Non-empty zero-indexed array A consisting of N integers
+     * @param int[] $A Non-empty zero-indexed array A consisting of N integers
      *
      * @return int The starting position of a slice whose average is minimal
      */

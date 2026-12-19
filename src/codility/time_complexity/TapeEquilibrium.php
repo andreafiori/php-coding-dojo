@@ -67,7 +67,7 @@ class TapeEquilibrium
      *
      * @param array $A Non-empty zero-indexed array A
      *
-     * @param int The minimal difference that can be achieved
+     * @return int The minimal difference that can be achieved
      */
     public function solution($A)
     {
