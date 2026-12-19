@@ -11,9 +11,11 @@ prefer small, readable, idiomatic solutions over clever frameworks.
 
 ## Environment
 
-- PHP >= 8.2 (locally tested on PHP 8.3.x via Laragon)
+- PHP >= 8.3 (enforced by `composer.json`; CI matrix runs 8.3 and 8.4)
 - Composer 2
-- PHPUnit 11 (installed under `vendor/`), Mockery for some tests
+- PHPUnit 12 (installed under `vendor/`), Mockery for some tests
+- PHPStan 2 for static analysis (level 5, config in `phpstan.neon`,
+  historical errors tracked in `phpstan-baseline.neon`)
 
 ## Commands
 
@@ -21,26 +23,35 @@ prefer small, readable, idiomatic solutions over clever frameworks.
 | --- | --- |
 | Install dependencies | `composer install` |
 | Refresh autoloader | `composer dump-autoload` |
-| Run all tests | `vendor/bin/phpunit -c tests` |
+| Run all tests | `composer test` (or `vendor/bin/phpunit -c tests`) |
+| Run all tests, testdox output | `composer testdox` |
 | Run a single test file | `vendor/bin/phpunit -c tests tests/path/to/FileTest.php` |
 | Run a single test method | `vendor/bin/phpunit -c tests --filter testMethodName` |
+| Static analysis | `composer stan` (or `vendor/bin/phpstan analyse`) |
 | Code coverage (HTML) | `vendor/bin/phpunit -c tests --coverage-html=coverage` (requires Xdebug or pcov) |
 
 **On Windows, use forward slashes or doubled backslashes in shell commands;
-PHPUnit binary is `vendor/bin/phpunit` (or `vendor\bin\phpunit` in cmd).**
+binaries live in `vendor/bin/` (e.g. `vendor\bin\phpunit` in cmd).**
 
 ## Layout & conventions
 
 ```
-src/                    # solutions (algorithms, code_katas, codility, design patterns)
+src/                    # solutions (algorithms, code_katas, codility, data_structures, design_patterns)
   algorithms/           # math, strings, search, graph
   code_katas/           # e.g. bowling, tennis, mastermind
   codility/             # one directory per Codility lesson, .md/.pdf brief + .php solution
-tests/                  # mirrors src/ structure, tests\psr-4 namespace
+  data_structures/      # e.g. closure
+  design_patterns/      # behavioral, creational, structural, concurrency, uml
+tests/                  # mirrors src/ structure, tests\ psr-4 namespace
   phpunit.xml           # PHPUnit config lives HERE, not in the repo root
   bootstrap.php         # requires vendor/autoload.php
+  utils/                # test helpers
 docs/                   # kata write-ups (leap years, string calculator, games)
 notes/                  # rough notes for katas
+phpstan.neon            # PHPStan config (level 5, analyses src + tests)
+phpstan-baseline.neon   # generated PHPStan baseline (do not hand-edit)
+.editorconfig            # utf-8, LF, 4-space indent (2 for YAML), trim trailing whitespace
+.github/workflows/ci.yml # CI: PHP 8.3 + 8.4, composer validate --strict, phpunit, phpstan
 ```
 
 - Autoloading is **PSR-4, empty root namespace**: a class in
@@ -49,11 +60,12 @@ notes/                  # rough notes for katas
 - Test files mirror the source path, e.g.
   `src/codility/arrays/OddOccurrencesInArray.php` →
   `tests/codility/arrays/OddOccurrencesInArrayTest.php` with
-  `namespace tests\codility\arrays;`.
+  `namespace tests\codility\arrays;` (autoloaded via composer `autoload-dev`).
 - PHPUnit's `<source>` block includes `../src` (relative to `tests/phpunit.xml`);
   keep this so coverage only measures solution code.
-- `.gitignore` excludes `vendor/`, `coverage/`, `.phpunit.cache` and
-  `composer.lock` — do not commit them.
+- `.gitignore` excludes `vendor/`, `coverage/`, `.phpunit.cache`,
+  `composer.lock`, `.idea`, `.phplint-cache` and PHPUnit result caches —
+  do not commit them.
 
 ## Rules for agents
 
@@ -62,6 +74,8 @@ notes/                  # rough notes for katas
 - New classes: `final` where reasonable, strict, dependency-light code; no new
   external runtime dependencies.
 - Do not modify vendor/, coverage/, or cache directories.
+- Keep new code PHPStan-clean at level 5. Do not silence real errors with
+  `@phpstan-ignore` comments, type casts or baseline entries; fix the cause.
 - Keep Codility solutions next to their `.md`/`.pdf` brief in the same lesson
   folder.
 - The test suite is expected to finish in well under a minute; do not add slow
@@ -69,8 +83,13 @@ notes/                  # rough notes for katas
 
 ## Known baseline (current)
 
-- All test must pass.
-- PHPUnit reports a number of deprecation warnings originating from the
-  historical source code (e.g. implicit nullable parameters). These are
-  acknowledged noise and are suppressed in `tests/phpunit.xml`; do not treat
-  them as regressions unless the *count of failing tests* changes.
+- Test suite is green: 459 tests, 572 assertions, 0 failures (PHPUnit 12.5).
+- PHPUnit reports warnings (10) and deprecation warnings (~978) originating
+  from the historical source code (e.g. implicit nullable parameters). These
+  are acknowledged noise; detail output is suppressed in `tests/phpunit.xml`.
+  Do not treat them as regressions unless the *count of failing tests* changes.
+- PHPStan level 5 has a generated baseline for the historical code, but still
+  reports 24 non-baselineable errors (`method.tentativeReturnType`,
+  `method.childParameterType`, `method.abstract`, `class.notFound`) in
+  `src/design_patterns/`. These are known pending cleanup, not regressions
+  to chase when working elsewhere.

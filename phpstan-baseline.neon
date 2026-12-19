@@ -1,0 +1,907 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Call to function is_int\(\) with int will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: src/algorithms/math/LeapYears.php
+
+		-
+			message: '#^Parameter \#1 \$value of class algorithms\\strings\\FizzBuzz\\Maybe constructor expects string, null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/algorithms/strings/FizzBuzz/Maybe.php
+
+		-
+			message: '#^Call to function is_numeric\(\) with int will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: src/algorithms/strings/NumbersInWords.php
+
+		-
+			message: '#^Comparison operation "\<" between int\<0, max\> and 0 is always false\.$#'
+			identifier: smaller.alwaysFalse
+			count: 1
+			path: src/algorithms/strings/NumbersInWords.php
+
+		-
+			message: '#^Invalid array key type float\.$#'
+			identifier: offsetAccess.invalidOffset
+			count: 1
+			path: src/algorithms/strings/NumbersInWords.php
+
+		-
+			message: '#^Parameter \#1 \$haystack of function strpos expects string, int\<0, max\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/algorithms/strings/NumbersInWords.php
+
+		-
+			message: '#^Parameter \#2 \$string of function explode expects string, int\<0, max\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/algorithms/strings/NumbersInWords.php
+
+		-
+			message: '#^Result of && is always false\.$#'
+			identifier: booleanAnd.alwaysFalse
+			count: 1
+			path: src/algorithms/strings/NumbersInWords.php
+
+		-
+			message: '#^Parameter \#2 \$subject of function preg_split expects string, int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/algorithms/strings/StringCalculator.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(array Non\-empty zero\-indexed array A\)\: Unexpected token "Non\-empty", expected variable at offset 293 on line 11$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: src/codility/counting_elements/FrogRiverOne.php
+
+		-
+			message: '#^PHPDoc tag @return has invalid value \(\$cache array\[P\]\[climb_combinations_for_number_of_rungs\]\)\: Unexpected token "\$cache", expected type at offset 335 on line 9$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: src/codility/fibonacci_numbers/Ladder.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(int\[\] Non\-empty zero\-indexed array A consisting of N integers\)\: Unexpected token "Non\-empty", expected variable at offset 214 on line 8$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: src/codility/prefix_sums/MinAvgTwoSlice.php
+
+		-
+			message: '#^Method codility\\prime_and_composite_numbers\\Flags\:\:solution\(\) should return int but returns float\.$#'
+			identifier: return.type
+			count: 1
+			path: src/codility/prime_and_composite_numbers/Flags.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(array Non\-empty zero\-indexed array A consisting of N integers\)\: Unexpected token "Non\-empty", expected variable at offset 214 on line 8$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: src/codility/prime_and_composite_numbers/Peaks.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(int\[\] Zero\-indexed array A of N non\-negative integers, specifying the radiuses of the discs\)\: Unexpected token "Zero\-indexed", expected variable at offset 214 on line 8$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: src/codility/sorting/NumberOfDiscIntersections.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$A$#'
+			identifier: parameter.notFound
+			count: 1
+			path: src/codility/sorting/Triangle.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$B$#'
+			identifier: parameter.notFound
+			count: 1
+			path: src/codility/sorting/Triangle.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$C$#'
+			identifier: parameter.notFound
+			count: 1
+			path: src/codility/sorting/Triangle.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(int\[\] Zero\-indexed array H of N positive integers, specifying the height of the wall at some position\)\: Unexpected token "Zero\-indexed", expected variable at offset 212 on line 8$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: src/codility/stacks_and_queues/StoneWall.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(int The minimal difference that can be achieved\)\: Unexpected token "The", expected variable at offset 311 on line 12$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: src/codility/time_complexity/TapeEquilibrium.php
+
+		-
+			message: '#^Undefined variable\: \$this$#'
+			identifier: variable.undefined
+			count: 1
+			path: src/data_structures/closure/ClosureNumberSample.php
+
+		-
+			message: '#^Variable \$this in isset\(\) is never defined\.$#'
+			identifier: isset.variable
+			count: 1
+			path: src/data_structures/closure/ClosureNumberSample.php
+
+		-
+			message: '#^Loose comparison using \!\= between null and null will always evaluate to false\.$#'
+			identifier: notEqual.alwaysFalse
+			count: 1
+			path: src/design_patterns/behavioral/chain_of_responsibility/BookSubTopic.php
+
+		-
+			message: '#^Property design_patterns\\behavioral\\chain_of_responsibility\\BookSubTopic\:\:\$title \(null\) does not accept string\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: src/design_patterns/behavioral/chain_of_responsibility/BookSubTopic.php
+
+		-
+			message: '#^Property design_patterns\\behavioral\\chain_of_responsibility\\BookTopic\:\:\$title \(string\) does not accept null\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: src/design_patterns/behavioral/chain_of_responsibility/BookTopic.php
+
+		-
+			message: '#^Call to function is_numeric\(\) with int will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: src/design_patterns/behavioral/iterator/BookList.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$bookList_in$#'
+			identifier: parameter.notFound
+			count: 1
+			path: src/design_patterns/behavioral/iterator/BookListIterator.php
+
+		-
+			message: '#^Parameter \#2 \$mediator of class design_patterns\\behavioral\\mediator\\BookAuthorColleague constructor expects string, \$this\(design_patterns\\behavioral\\mediator\\BookMediator\) given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/design_patterns/behavioral/mediator/BookMediator.php
+
+		-
+			message: '#^Call to an undefined method SplSubject\:\:menoDiMille\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/html_it/Observer.php
+
+		-
+			message: '#^Call to an undefined method SplSubject\:\:piuDiMille\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/html_it/Observer.php
+
+		-
+			message: '#^Call to an undefined method SplSubject\:\:piuDiMille\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/html_it/ObserverB.php
+
+		-
+			message: '#^Parameter \#2 \$arrays of function array_diff expects an array of values castable to string, array\<int, SplObserver\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/design_patterns/behavioral/observer/html_it/SplSubject.php
+
+		-
+			message: '#^Access to constant ALLOW on an unknown class design_patterns\\behavioral\\observer\\login\\Login\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/login/Logging.php
+
+		-
+			message: '#^Access to constant ALREADY_LOGGED_IN on an unknown class design_patterns\\behavioral\\observer\\login\\Login\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/login/Logging.php
+
+		-
+			message: '#^Access to constant INCORRECT_PWD on an unknown class design_patterns\\behavioral\\observer\\login\\Login\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/login/Logging.php
+
+		-
+			message: '#^Access to constant UNKNOWN_USER on an unknown class design_patterns\\behavioral\\observer\\login\\Login\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/login/Logging.php
+
+		-
+			message: '#^Call to an undefined method SplSubject\:\:getStatus\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/login/Logging.php
+
+		-
+			message: '#^Call to an undefined method SplSubject\:\:getStatus\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/login/Security.php
+
+		-
+			message: '#^Instantiated class Logging not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/login/index.php
+
+		-
+			message: '#^Parameter \#1 \$observer of method Login\:\:attach\(\) expects SplObserver, Logging given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/design_patterns/behavioral/observer/login/index.php
+
+		-
+			message: '#^Call to an undefined method SplSubject\:\:getContent\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/newspaper/Reader.php
+
+		-
+			message: '#^Call to method attach\(\) on an unknown class Newspaper\.$#'
+			identifier: class.notFound
+			count: 3
+			path: src/design_patterns/behavioral/observer/newspaper/testNewspaper.php
+
+		-
+			message: '#^Call to method breakOutNews\(\) on an unknown class Newspaper\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/newspaper/testNewspaper.php
+
+		-
+			message: '#^Call to method detach\(\) on an unknown class Newspaper\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/newspaper/testNewspaper.php
+
+		-
+			message: '#^Instantiated class Newspaper not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/behavioral/observer/newspaper/testNewspaper.php
+
+		-
+			message: '#^Instantiated class Reader not found\.$#'
+			identifier: class.notFound
+			count: 3
+			path: src/design_patterns/behavioral/observer/newspaper/testNewspaper.php
+
+		-
+			message: '#^Method design_patterns\\behavioral\\state\\book\\BookContext\:\:getBookTitleState\(\) should return string\|null but returns design_patterns\\behavioral\\state\\book\\BookTitleStateInterface\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: src/design_patterns/behavioral/state/book/BookContext.php
+
+		-
+			message: '#^Parameter \#1 \$context of method design_patterns\\behavioral\\state\\book\\BookTitleStateInterface\:\:showTitle\(\) expects string, \$this\(design_patterns\\behavioral\\state\\book\\BookContext\) given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/design_patterns/behavioral/state/book/BookContext.php
+
+		-
+			message: '#^Parameter \#1 \$titleState_in of method design_patterns\\behavioral\\state\\book\\BookContext\:\:setTitleState\(\) expects string, design_patterns\\behavioral\\state\\book\\BookTitleStateStars given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/design_patterns/behavioral/state/book/BookContext.php
+
+		-
+			message: '#^Property design_patterns\\behavioral\\state\\book\\BookContext\:\:\$bookTitleState \(design_patterns\\behavioral\\state\\book\\BookTitleStateInterface\|null\) does not accept string\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: src/design_patterns/behavioral/state/book/BookContext.php
+
+		-
+			message: '#^Property design_patterns\\behavioral\\state\\book\\BookContext\:\:\$bookTitleState \(design_patterns\\behavioral\\state\\book\\BookTitleStateInterface\|null\) is never assigned design_patterns\\behavioral\\state\\book\\BookTitleStateInterface so it can be removed from the property type\.$#'
+			identifier: property.unusedType
+			count: 1
+			path: src/design_patterns/behavioral/state/book/BookContext.php
+
+		-
+			message: '#^Call to an undefined method design_patterns\\behavioral\\state\\book\\BookTitleStateInterface\:\:getBook\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/design_patterns/behavioral/state/book/BookTitleStateExclaim.php
+
+		-
+			message: '#^Call to an undefined method design_patterns\\behavioral\\state\\book\\BookTitleStateInterface\:\:setTitleState\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/design_patterns/behavioral/state/book/BookTitleStateExclaim.php
+
+		-
+			message: '#^Cannot call method getBook\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: src/design_patterns/behavioral/state/book/BookTitleStateStars.php
+
+		-
+			message: '#^Cannot call method setTitleState\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: src/design_patterns/behavioral/state/book/BookTitleStateStars.php
+
+		-
+			message: '#^Loose comparison using \=\= between null and null will always evaluate to true\.$#'
+			identifier: equal.alwaysTrue
+			count: 1
+			path: src/design_patterns/behavioral/template_method/TemplateAbstract.php
+
+		-
+			message: '#^Property AbstractPHPBook\:\:\$subject is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: src/design_patterns/creational/abstract_factory/book/AbstractPHPBook.php
+
+		-
+			message: '#^Property OReillyBookFactory\:\:\$context is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: src/design_patterns/creational/abstract_factory/book/OReillyBookFactory.php
+
+		-
+			message: '#^Property SamsBookFactory\:\:\$context is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: src/design_patterns/creational/abstract_factory/book/SamsBookFactory.php
+
+		-
+			message: '#^Parameter \#1 \$seed of function mt_srand expects int\|null, float given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/design_patterns/creational/abstract_factory/book/SamsPHPBook.php
+
+		-
+			message: '#^Property design_patterns\\creational\\builder\\book\\HTMLPageDirector\:\:\$builder \(design_patterns\\creational\\builder\\book\\HTMLPageBuilder\) does not accept design_patterns\\creational\\builder\\book\\AbstractPageBuilder\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: src/design_patterns/creational/builder/book/HTMLPageDirector.php
+
+		-
+			message: '#^Call to method GetPage\(\) on an unknown class HTMLPageDirector\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/creational/builder/book/test.php
+
+		-
+			message: '#^Call to method buildPage\(\) on an unknown class HTMLPageDirector\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/creational/builder/book/test.php
+
+		-
+			message: '#^Instantiated class HTMLPageBuilder not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/creational/builder/book/test.php
+
+		-
+			message: '#^Instantiated class HTMLPageDirector not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/creational/builder/book/test.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(integer\)\: Unexpected token "\\r\\n     ", expected variable at offset 26 on line 2$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: src/design_patterns/creational/builder/tree/Tree.php
+
+		-
+			message: '#^Property OReillyFactoryMethod\:\:\$context is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: src/design_patterns/creational/factory/book/OReillyFactoryMethod.php
+
+		-
+			message: '#^Property SamsFactoryMethod\:\:\$context is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: src/design_patterns/creational/factory/book/SamsFactoryMethod.php
+
+		-
+			message: '#^Parameter \#1 \$seed of function mt_srand expects int\|null, float given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/design_patterns/creational/factory/book/SamsPhpBook.php
+
+		-
+			message: '#^Property Fruit\:\:\$type is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: src/design_patterns/creational/lazy_initialization/fruit.php
+
+		-
+			message: '#^Access to an undefined property JavascriptWidget\:\:\$_text\.$#'
+			identifier: property.notFound
+			count: 2
+			path: src/design_patterns/creational/prototype/WidgetPrototype.php
+
+		-
+			message: '#^Property LoginPage\:\:\$_widget is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: src/design_patterns/creational/prototype/WidgetPrototype.php
+
+		-
+			message: '#^Call to an undefined method Singleton\:\:initialize\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/design_patterns/creational/singleton/singleton1.php
+
+		-
+			message: '#^Call to an undefined method application\:\:initialize\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/design_patterns/creational/singleton/singleton1.php
+
+		-
+			message: '#^Call to an undefined static method Singleton\:\:getInstanceObject\(\)\.$#'
+			identifier: staticMethod.notFound
+			count: 1
+			path: src/design_patterns/creational/singleton/singleton1.php
+
+		-
+			message: '#^Class Singleton referenced with incorrect case\: singleton\.$#'
+			identifier: class.nameCase
+			count: 1
+			path: src/design_patterns/creational/singleton/singleton1.php
+
+		-
+			message: '#^Instantiated class application is abstract\.$#'
+			identifier: new.abstract
+			count: 1
+			path: src/design_patterns/creational/singleton/singleton1.php
+
+		-
+			message: '#^Access to an undefined property Singleton\:\:\$value1\.$#'
+			identifier: property.notFound
+			count: 1
+			path: src/design_patterns/creational/singleton/singleton2.php
+
+		-
+			message: '#^Call to an undefined method Singleton\:\:initialize\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/design_patterns/creational/singleton/singleton2.php
+
+		-
+			message: '#^Class Singleton referenced with incorrect case\: singleton\.$#'
+			identifier: class.nameCase
+			count: 1
+			path: src/design_patterns/creational/singleton/singleton2.php
+
+		-
+			message: '#^Class Singleton referenced with incorrect case\: singleton\.$#'
+			identifier: class.nameCase
+			count: 3
+			path: src/design_patterns/creational/singleton/singleton3.php
+
+		-
+			message: '#^Method Singleton\:\:__wakeup\(\) is unused\.$#'
+			identifier: method.unused
+			count: 1
+			path: src/design_patterns/creational/singleton/singleton4.php
+
+		-
+			message: '#^Unsafe usage of new static\(\)\.$#'
+			identifier: new.static
+			count: 1
+			path: src/design_patterns/creational/singleton/singleton4.php
+
+		-
+			message: '#^Instantiated class BridgeBookCapsImp not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/adapter/fluffycat/BridgeBook.php
+
+		-
+			message: '#^Call to method sendEmail\(\) on an unknown class design_patterns\\structural\\adapter\\notification_manager\\EmailService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/EmailAdapter.php
+
+		-
+			message: '#^Call to method setFrom\(\) on an unknown class design_patterns\\structural\\adapter\\notification_manager\\EmailService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/EmailAdapter.php
+
+		-
+			message: '#^Call to method setMessage\(\) on an unknown class design_patterns\\structural\\adapter\\notification_manager\\EmailService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/EmailAdapter.php
+
+		-
+			message: '#^Call to method setTitle\(\) on an unknown class design_patterns\\structural\\adapter\\notification_manager\\EmailService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/EmailAdapter.php
+
+		-
+			message: '#^Call to method setTo\(\) on an unknown class design_patterns\\structural\\adapter\\notification_manager\\EmailService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/EmailAdapter.php
+
+		-
+			message: '#^Instantiated class design_patterns\\structural\\adapter\\notification_manager\\EmailService not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/EmailAdapter.php
+
+		-
+			message: '#^Method design_patterns\\structural\\adapter\\notification_manager\\NotificationManager\:\:sendNotification\(\) should return bool but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/NotificationManager.php
+
+		-
+			message: '#^Unreachable statement \- code above always terminates\.$#'
+			identifier: deadCode.unreachable
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/NotificationManager.php
+
+		-
+			message: '#^Call to method sendText\(\) on an unknown class design_patterns\\structural\\adapter\\notification_manager\\SmsService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/SmsAdapter.php
+
+		-
+			message: '#^Call to method setMessage\(\) on an unknown class design_patterns\\structural\\adapter\\notification_manager\\SmsService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/SmsAdapter.php
+
+		-
+			message: '#^Call to method setRecipient\(\) on an unknown class design_patterns\\structural\\adapter\\notification_manager\\SmsService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/SmsAdapter.php
+
+		-
+			message: '#^Instantiated class design_patterns\\structural\\adapter\\notification_manager\\SmsService not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/SmsAdapter.php
+
+		-
+			message: '#^Call to method design_patterns\\structural\\adapter\\notification_manager\\TwitterService\:\:sendTweet\(\) on a separate line has no effect\.$#'
+			identifier: method.resultUnused
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/TwitterAdapter.php
+
+		-
+			message: '#^Call to method design_patterns\\structural\\adapter\\notification_manager\\TwitterService\:\:setMessage\(\) on a separate line has no effect\.$#'
+			identifier: method.resultUnused
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/TwitterAdapter.php
+
+		-
+			message: '#^Method design_patterns\\structural\\adapter\\notification_manager\\TwitterService\:\:sendTweet\(\) invoked with 0 parameters, 1 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: src/design_patterns/structural/adapter/notification_manager/TwitterAdapter.php
+
+		-
+			message: '#^Call to method pay\(\) on an unknown class PaypalAdapter\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/adapter/paypal_adapter/testShop.php
+
+		-
+			message: '#^Instantiated class PaypalAdapter not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/adapter/paypal_adapter/testShop.php
+
+		-
+			message: '#^Call to method showAuthorTitle\(\) on an unknown class BridgeBookAuthorTitle\.$#'
+			identifier: class.notFound
+			count: 2
+			path: src/design_patterns/structural/bridge/book/testBridge.php
+
+		-
+			message: '#^Instantiated class BridgeBookAuthorTitle not found\.$#'
+			identifier: class.notFound
+			count: 2
+			path: src/design_patterns/structural/bridge/book/testBridge.php
+
+		-
+			message: '#^Parameter \#1 \$dX of class CircleShape constructor expects DrawingAPI, int given\.$#'
+			identifier: argument.type
+			count: 2
+			path: src/design_patterns/structural/bridge/wiki_implementation.php
+
+		-
+			message: '#^Class FileComponent constructor invoked with 3 parameters, 2 required\.$#'
+			identifier: arguments.count
+			count: 3
+			path: src/design_patterns/structural/composite/FileComponent.php
+
+		-
+			message: '#^Parameter \$file of method ComponentInterface\:\:addFile\(\) has invalid type HardDriveContent\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/composite/FileComponent.php
+
+		-
+			message: '#^Parameter \$file of method ComponentInterface\:\:removeFile\(\) has invalid type HardDriveContent\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/composite/FileComponent.php
+
+		-
+			message: '#^Property Team\:\:\$_name is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: src/design_patterns/structural/composite/composite-sample1.php
+
+		-
+			message: '#^Undefined variable\: \$res$#'
+			identifier: variable.undefined
+			count: 1
+			path: src/design_patterns/structural/composite/composite-sample1.php
+
+		-
+			message: '#^Method P\:\:getName\(\) should return string but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: src/design_patterns/structural/composite/eye.php
+
+		-
+			message: '#^Return type \(\$this\(CompositeListItem\)\) of method CompositeListItem\:\:getComposite\(\) should be compatible with return type \(null\) of method ListItem\:\:getComposite\(\)$#'
+			identifier: method.childReturnType
+			count: 1
+			path: src/design_patterns/structural/composite/grocery/CompositeListItem.php
+
+		-
+			message: '#^Call to function is_object\(\) with ToDoList will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: src/design_patterns/structural/composite/grocery/index.php
+
+		-
+			message: '#^Call to function is_string\(\) with bool will always evaluate to false\.$#'
+			identifier: function.impossibleType
+			count: 1
+			path: src/design_patterns/structural/decorator/PropertyDecorator/PaddedPropertyDecorator.php
+
+		-
+			message: '#^Method PaddedPropertyDecorator\:\:__construct\(\) with return type void returns null but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: src/design_patterns/structural/decorator/PropertyDecorator/PaddedPropertyDecorator.php
+
+		-
+			message: '#^Result of method PropertyDecoratorAbstract\:\:__construct\(\) \(void\) is used\.$#'
+			identifier: staticMethod.void
+			count: 1
+			path: src/design_patterns/structural/decorator/PropertyDecorator/PaddedPropertyDecorator.php
+
+		-
+			message: '#^Parameter \#3 \$string of class PaddedPropertyDecorator constructor expects bool, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/design_patterns/structural/decorator/PropertyDecorator/testPropertyDecorator.php
+
+		-
+			message: '#^Class Shop referenced with incorrect case\: shop\.$#'
+			identifier: class.nameCase
+			count: 1
+			path: src/design_patterns/structural/decorator/ShopDecorator.php
+
+		-
+			message: '#^Class application referenced with incorrect case\: Application\.$#'
+			identifier: class.nameCase
+			count: 1
+			path: src/design_patterns/structural/decorator/app/ConfigDecorator.php
+
+		-
+			message: '#^Class app referenced with incorrect case\: App\.$#'
+			identifier: class.nameCase
+			count: 1
+			path: src/design_patterns/structural/decorator/app/testAppDecorator.php
+
+		-
+			message: '#^Parameter \#2 \$return of function print_r expects bool, int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/design_patterns/structural/decorator/app/testAppDecorator.php
+
+		-
+			message: '#^Call to method BookTitleDecorator\:\:showTitle\(\) on a separate line has no effect\.$#'
+			identifier: method.resultUnused
+			count: 1
+			path: src/design_patterns/structural/decorator/fluffy_cat/testBookDecorator.php
+
+		-
+			message: '#^Access to an undefined property design_patterns\\structural\\facade\\calculator\\CalculatorFacade\:\:\$_adder\.$#'
+			identifier: property.notFound
+			count: 2
+			path: src/design_patterns/structural/facade/calculator/testCalculatorFacade.php
+
+		-
+			message: '#^Access to an undefined property design_patterns\\structural\\facade\\calculator\\CalculatorFacade\:\:\$_divider\.$#'
+			identifier: property.notFound
+			count: 2
+			path: src/design_patterns/structural/facade/calculator/testCalculatorFacade.php
+
+		-
+			message: '#^Access to an undefined property design_patterns\\structural\\facade\\calculator\\CalculatorFacade\:\:\$_multiplier\.$#'
+			identifier: property.notFound
+			count: 2
+			path: src/design_patterns/structural/facade/calculator/testCalculatorFacade.php
+
+		-
+			message: '#^Access to an undefined property design_patterns\\structural\\facade\\calculator\\CalculatorFacade\:\:\$_subtractor\.$#'
+			identifier: property.notFound
+			count: 2
+			path: src/design_patterns/structural/facade/calculator/testCalculatorFacade.php
+
+		-
+			message: '#^Instantiated class design_patterns\\structural\\facade\\calculator\\Exception not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/facade/calculator/testCalculatorFacade.php
+
+		-
+			message: '#^PHPDoc tag @throws with type design_patterns\\structural\\facade\\calculator\\Exception is not subtype of Throwable$#'
+			identifier: throws.notThrowable
+			count: 2
+			path: src/design_patterns/structural/facade/calculator/testCalculatorFacade.php
+
+		-
+			message: '#^Throwing object of an unknown class design_patterns\\structural\\facade\\calculator\\Exception\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/facade/calculator/testCalculatorFacade.php
+
+		-
+			message: '#^Unreachable statement \- code above always terminates\.$#'
+			identifier: deadCode.unreachable
+			count: 4
+			path: src/design_patterns/structural/facade/calculator/testCalculatorFacade.php
+
+		-
+			message: '#^Call to static method arrayToString\(\) on an unknown class ArrayStringFunctions\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/facade/fluffycat/CaseReverseFacade.php
+
+		-
+			message: '#^Call to static method reverseCase\(\) on an unknown class ArrayCaseReverse\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/facade/fluffycat/CaseReverseFacade.php
+
+		-
+			message: '#^Call to static method stringToArray\(\) on an unknown class ArrayStringFunctions\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/facade/fluffycat/CaseReverseFacade.php
+
+		-
+			message: '#^Call to method addBook\(\) on an unknown class FlyweightBookShelf\.$#'
+			identifier: class.notFound
+			count: 4
+			path: src/design_patterns/structural/flyweight/fluffycat/testFlyweightBook.php
+
+		-
+			message: '#^Call to method getBook\(\) on an unknown class FlyweightFactory\.$#'
+			identifier: class.notFound
+			count: 3
+			path: src/design_patterns/structural/flyweight/fluffycat/testFlyweightBook.php
+
+		-
+			message: '#^Call to method showBooks\(\) on an unknown class FlyweightBookShelf\.$#'
+			identifier: class.notFound
+			count: 3
+			path: src/design_patterns/structural/flyweight/fluffycat/testFlyweightBook.php
+
+		-
+			message: '#^Instantiated class FlyweightBookShelf not found\.$#'
+			identifier: class.notFound
+			count: 2
+			path: src/design_patterns/structural/flyweight/fluffycat/testFlyweightBook.php
+
+		-
+			message: '#^Instantiated class FlyweightFactory not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/flyweight/fluffycat/testFlyweightBook.php
+
+		-
+			message: '#^Class design_patterns\\structural\\proxy\\fluffycat\\BookList referenced with incorrect case\: design_patterns\\structural\\proxy\\fluffycat\\bookList\.$#'
+			identifier: class.nameCase
+			count: 1
+			path: src/design_patterns/structural/proxy/fluffycat/ProxyBookList.php
+
+		-
+			message: '#^Call to method addBook\(\) on an unknown class ProxyBookList\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/proxy/fluffycat/testProxyBook.php
+
+		-
+			message: '#^Call to method getBook\(\) on an unknown class ProxyBookList\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/proxy/fluffycat/testProxyBook.php
+
+		-
+			message: '#^Call to method getBookCount\(\) on an unknown class ProxyBookList\.$#'
+			identifier: class.notFound
+			count: 2
+			path: src/design_patterns/structural/proxy/fluffycat/testProxyBook.php
+
+		-
+			message: '#^Call to method removeBook\(\) on an unknown class ProxyBookList\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/proxy/fluffycat/testProxyBook.php
+
+		-
+			message: '#^Instantiated class ProxyBookList not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: src/design_patterns/structural/proxy/fluffycat/testProxyBook.php
+
+		-
+			message: '#^Parameter \#1 \$year of method algorithms\\math\\LeapYears\:\:isLeap\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: tests/algorithms/math/LeapYearsTest.php
+
+		-
+			message: '#^Method test\\algorithms\\math\\MathematicalLibraryTest\:\:aCalculatorWithSum\(\) is unused\.$#'
+			identifier: method.unused
+			count: 1
+			path: tests/algorithms/math/MathematicalLibraryTest.php
+
+		-
+			message: '#^Parameter \#1 \$numbers of method algorithms\\strings\\StringCalculator\:\:add\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 7
+			path: tests/algorithms/strings/StringCalculatorTest.php
+
+		-
+			message: '#^Call to method PHPUnit\\Framework\\Assert\:\:assertTrue\(\) with true will always evaluate to true\.$#'
+			identifier: method.alreadyNarrowedType
+			count: 1
+			path: tests/design_patterns/behavioral/mediator/MediatorBookTest.php
+
+		-
+			message: '#^Instanceof between design_patterns\\behavioral\\mediator\\BookAuthorColleague and design_patterns\\behavioral\\mediator\\BookAuthorColleague will always evaluate to true\.$#'
+			identifier: instanceof.alwaysTrue
+			count: 1
+			path: tests/design_patterns/behavioral/mediator/MediatorBookTest.php
+
+		-
+			message: '#^Parameter \#1 \$page of method design_patterns\\behavioral\\memento\\book\\BookReader\:\:setPage\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 4
+			path: tests/design_patterns/behavioral/memento/MementoBookTest.php
+
+		-
+			message: '#^Parameter \#1 \$book of class design_patterns\\behavioral\\state\\book\\BookContext constructor expects string, design_patterns\\behavioral\\state\\book\\Book given\.$#'
+			identifier: argument.type
+			count: 1
+			path: tests/design_patterns/behavioral/state/BookStateTest.php
+
+		-
+			message: '#^Property design_patterns\\creational\\abstract_factory\\CarFactoryTest\:\:\$carFactory is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: tests/design_patterns/creational/abstract_factory/CarFactoryTest.php

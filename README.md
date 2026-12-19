@@ -1,11 +1,12 @@
 # PHP Code Dojo
 
 Data structures, algorithms, design patterns and code kata implementations in
-PHP, each with PHPUnit tests and documentation.
+PHP, each with PHPUnit tests and documentation. Static analysis with PHPStan,
+continuous integration on GitHub Actions.
 
 ## Requirements
 
-- PHP >= 8.2 (locally verified on PHP 8.3)
+- PHP >= 8.3 (CI also tests 8.4)
 - Composer 2
 
 ## Installation
@@ -14,13 +15,22 @@ PHP, each with PHPUnit tests and documentation.
 composer install
 ```
 
-Verify PHPUnit is installed:
+Verify the tooling is installed:
 
 ```sh
 vendor/bin/phpunit --version
+vendor/bin/phpstan --version
 ```
 
 (On Windows with cmd.exe use `vendor\bin\phpunit --version`.)
+
+## Composer scripts
+
+| Script | Runs |
+| --- | --- |
+| `composer test` | `phpunit -c tests` |
+| `composer testdox` | `phpunit -c tests --testdox` |
+| `composer stan` | `phpstan analyse` |
 
 ## Testing
 
@@ -82,6 +92,28 @@ PHPUnit prints one character per test:
 | `S` | test was skipped |
 | `R` | test considered risky |
 
+## Static analysis
+
+PHPStan runs at level 5 over `src/` and `tests/` (see `phpstan.neon`).
+Historical errors are tracked in the generated `phpstan-baseline.neon`:
+
+```sh
+composer stan
+```
+
+Regenerate the baseline only when errors have been fixed or intentionally
+accepted:
+
+```sh
+vendor/bin/phpstan analyse --generate-baseline
+```
+
+## Continuous integration
+
+`.github/workflows/ci.yml` runs on every push to `master` and on pull
+requests: it validates `composer.json`, installs dependencies, runs the
+PHPUnit suite and PHPStan on a PHP 8.3 / 8.4 matrix.
+
 ## Project structure
 
 ```
@@ -89,15 +121,22 @@ src/
   algorithms/       math, strings, search, graph
   code_katas/       bowling, tennis, mastermind, ...
   codility/         one folder per Codility lesson (brief + solution)
+  data_structures/  closure, ...
+  design_patterns/  behavioral, creational, structural, concurrency, uml
 tests/              mirrors src/, same folder structure
   phpunit.xml       PHPUnit configuration
 docs/               kata write-ups (leap years, string calculator, games)
 notes/              exercise notes
+phpstan.neon        PHPStan configuration (level 5)
+phpstan-baseline.neon  generated PHPStan baseline
+.editorconfig        editor settings (utf-8, LF, 4-space indent)
+.github/workflows/  CI pipeline
 ```
 
 ## Resources
 
 - [PHPUnit](https://phpunit.de)
+- [PHPStan](https://phpstan.org)
 - [CodeKata.com](http://codekata.com)
 - [Coding Dojo kata catalogue](http://codingdojo.org/KataCatalogue/)
 - [Codility](https://www.codility.com)
