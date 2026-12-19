@@ -9,10 +9,10 @@ class BookTitleStateExclaim implements BookTitleStateInterface
     /**
      * Show title
      *
-     * @param $context
+     * @param BookContext $context
      * @return mixed|BookTitleStateInterface
      */
-    public function showTitle(BookTitleStateInterface $context) {
+    public function showTitle(BookContext $context) {
 
         $title = $context->getBook()->getTitle();
 

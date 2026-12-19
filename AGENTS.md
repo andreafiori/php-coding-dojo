@@ -90,8 +90,9 @@ phpstan-baseline.neon   # generated PHPStan baseline (do not hand-edit)
   from the historical source code (e.g. implicit nullable parameters). These
   are acknowledged noise; detail output is suppressed in `tests/phpunit.xml`.
   Do not treat them as regressions unless the *count of failing tests* changes.
-- PHPStan level 5 has a generated baseline for the historical code, but still
-  reports 24 non-baselineable errors (`method.tentativeReturnType`,
-  `method.childParameterType`, `method.abstract`, `class.notFound`) in
-  `src/design_patterns/`. These are known pending cleanup, not regressions
-  to chase when working elsewhere.
+- PHPStan level 5 is fully green (`composer stan` exits 0): the historical
+  baseline in `phpstan-baseline.neon` is in sync, and the 24 non-baselineable
+  errors (`method.tentativeReturnType`, `method.childParameterType`,
+  `method.abstract`, `class.notFound`) previously reported in
+  `src/design_patterns/` have been fixed at their source. Keep new code
+  PHPStan-clean; regenerate the baseline only when intentionally changing it.

@@ -6,8 +6,8 @@ abstract class ComponentInterface
 	public $name;
  
 	abstract public function getFile($offset = 0);
-	abstract public function addFile(HardDriveContent $file);
-	abstract public function removeFile(HardDriveContent $file);
+	abstract public function addFile(ComponentInterface $file);
+	abstract public function removeFile(ComponentInterface $file);
  
 	public function __construct($id, $name)
 	{

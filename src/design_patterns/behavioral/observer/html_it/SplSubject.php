@@ -20,7 +20,7 @@ class Subject implements SplSubject {
      *
      * @param SplObserver $obs
      */
-    public function attach(SplObserver $obs) {
+    public function attach(SplObserver $obs): void {
         $this->observers[] = $obs;
     }
 
@@ -29,14 +29,14 @@ class Subject implements SplSubject {
      *
      * @param SplObserver $obs
      */
-    public function detach(SplObserver $obs) {
+    public function detach(SplObserver $obs): void {
         $this->observers = array_diff($this->observers, array($obs));
     }
 
     /**
      * notify() segnala il verificarsi di un evento a carico del subject
      */
-    public function notify() {
+    public function notify(): void {
         foreach($this->observers as $observer) {
             $observer->update($this);
         }

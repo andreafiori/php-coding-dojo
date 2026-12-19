@@ -5,7 +5,7 @@ class Security implements SplObserver {
     /**
      * @param SplSubject $SplSubject
      */
-    public function update( SplSubject $SplSubject ) {
+    public function update( SplSubject $SplSubject ): void {
  
         $status = $SplSubject->getStatus();
  

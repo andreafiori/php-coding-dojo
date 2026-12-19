@@ -7,8 +7,8 @@ interface BookTitleStateInterface
     /**
      * Show title
      *
-     * @param string $context
+     * @param BookContext $context
      * @return mixed
      */
-    public function showTitle($context);
+    public function showTitle(BookContext $context);
 }

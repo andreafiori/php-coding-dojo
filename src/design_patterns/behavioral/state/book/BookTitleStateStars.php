@@ -7,10 +7,10 @@ class BookTitleStateStars implements BookTitleStateInterface {
     private $titleCount = 0;
 
     /**
-     * @param $context
+     * @param BookContext $context
      * @return mixed
      */
-    public function showTitle($context) {
+    public function showTitle(BookContext $context) {
 
         $title = $context->getBook()->getTitle();
 

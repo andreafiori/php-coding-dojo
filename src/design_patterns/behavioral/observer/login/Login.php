@@ -54,18 +54,18 @@ class Login implements SplSubject {
     /**
      * @param SplObserver $observer
      */
-    public function attach( SplObserver $observer ) {
+    public function attach( SplObserver $observer ): void {
         $this->storage->attach( $observer );
     }
 
     /**
      * @param SplObserver $observer
      */
-    public function detach( SplObserver $observer ) {
+    public function detach( SplObserver $observer ): void {
         $this->storage->detach( $observer );
     }
 
-    public function notify() {
+    public function notify(): void {
 
         foreach ( $this->storage as $observer ) {
             $observer->update( $this );

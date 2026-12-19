@@ -8,7 +8,7 @@ class ObserverB extends Observer {
     /**
      * @param SplSubject $sub
      */
-    public function update(SplSubject $sub) {
+    public function update(SplSubject $sub): void {
         if ($sub->piuDiMille() == true) {
             echo $this . ": - Non ti do un centesimo. <br />";
         }

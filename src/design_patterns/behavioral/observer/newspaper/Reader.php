@@ -22,7 +22,7 @@ class Reader implements \SplObserver {
     /**
      * @param \SplSubject $subject
      */
-    public function update(\SplSubject $subject) {
+    public function update(\SplSubject $subject): void {
         echo $this->name.' is reading breakout news <b>'.$subject->getContent().'</b><br>';
     }
 }

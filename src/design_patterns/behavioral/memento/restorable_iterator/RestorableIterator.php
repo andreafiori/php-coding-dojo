@@ -31,7 +31,7 @@ class RestorableIterator implements \Iterator, Restorable
     /**
      * @return mixed
      */
-    public function current()
+    public function current(): mixed
     {
         return $this->_data[$this->_cursor];
     }

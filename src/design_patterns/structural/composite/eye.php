@@ -1,5 +1,7 @@
 <?php
 
+namespace design_patterns\structural\composite;
+
 // FROM: http://www.giorgiosironi.com/2010/01/practical-php-patterns-composite.html
 
 /**
@@ -59,15 +61,6 @@ class P implements HtmlElement
     public function __toString()
     {
         return "<p>{$this->_text}</p>";
-    }
-
-    /**
-     * @return string    the name of the POST request key for this element,
-     *                   aka the "name" attribute.
-     */
-    public function getName()
-    {
-        // TODO: Implement getName() method.
     }
 }
 

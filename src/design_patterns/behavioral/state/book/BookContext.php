@@ -14,7 +14,7 @@ class BookContext
     /**
      * BookList is not instantiated at construct time
      *
-     * @param string $book
+     * @param Book $book
      */
     public function __construct($book) {
 
@@ -33,21 +33,21 @@ class BookContext
     }
 
     /**
-     * @return null|string
+     * @return Book
      */
     public function getBook() {
         return $this->book;
     }
 
     /**
-     * @param string $titleState_in
+     * @param BookTitleStateInterface $titleState_in
      */
     public function setTitleState($titleState_in) {
         $this->bookTitleState = $titleState_in;
     }
 
     /**
-     * @return null|string
+     * @return null|BookTitleStateInterface
      */
     public function getBookTitleState()
     {

@@ -30,7 +30,7 @@ class Observer implements SplObserver {
      *
      * @param SplSubject $subject
      */
-    public function update(SplSubject $subject) {
+    public function update(SplSubject $subject): void {
 
         if ($subject->menoDiMille() == true) {
             echo $this . ": - Te li presto. <br />";
