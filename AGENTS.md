@@ -54,8 +54,10 @@ phpstan-baseline.neon   # generated PHPStan baseline (do not hand-edit)
 .github/workflows/ci.yml # CI: PHP 8.3 + 8.4, composer validate --strict, phpunit, phpstan
 ```
 
-- Autoloading is **PSR-4, empty root namespace**: a class in
-  `src/algorithms/math/Factorial.php` must be declared as
+- Autoloading is **PSR-4 with explicit top-level prefixes**: each top-level
+  directory under `src/` (`algorithms`, `code_katas`, `codility`,
+  `data_structures`, `design_patterns`) is mapped in `composer.json`, so a class
+  in `src/algorithms/math/Factorial.php` must be declared as
   `namespace algorithms\math;` (no top-level vendor prefix).
 - Test files mirror the source path, e.g.
   `src/codility/arrays/OddOccurrencesInArray.php` →

@@ -13,7 +13,11 @@
     },
     "autoload": {
         "psr-4": {
-            "app\\": "src/"
+            "algorithms\\": "src/algorithms/",
+            "code_katas\\": "src/code_katas/",
+            "codility\\": "src/codility/",
+            "data_structures\\": "src/data_structures/",
+            "design_patterns\\": "src/design_patterns/"
         }
     },
     "autoload-dev": {
