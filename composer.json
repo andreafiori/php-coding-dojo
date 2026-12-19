@@ -1,6 +1,7 @@
 {
     "name": "andreafiori/php-coding-dojo",
     "description": "Data structures, algorithms, design patterns and code katas implementations with PHP and Unit Tests.",
+    "license": "MIT",
     "type": "project",
     "require": {
         "php": ">=8.3"
@@ -12,7 +13,7 @@
     },
     "autoload": {
         "psr-4": {
-            "": "src/"
+            "app\\": "src/"
         }
     },
     "autoload-dev": {
